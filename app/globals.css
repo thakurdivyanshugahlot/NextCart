@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --radius-xl: 1.5rem;
+  --radius-lg: 1rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.5rem;
+}
+
+@layer base {
+  :root {
+    --background: 40 20% 99%; /* Soft Cream White */
+    --foreground: 20 10% 15%; /* Warm Obsidian */
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 10% 15%;
+
+    --primary: 158 20% 35%; /* Nordic Sage Green */
+    --primary-foreground: 40 20% 98%;
+
+    --secondary: 40 15% 94%;
+    --secondary-foreground: 158 30% 25%;
+
+    --muted: 40 10% 94%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 40 20% 92%;
+    --accent-foreground: 158 30% 20%;
+
+    --border: 40 10% 90%;
+    --input: 40 10% 90%;
+    --ring: 158 20% 35%;
+  }
+
+  .dark {
+    --background: 20 10% 10%; /* Deep Warm Charcoal */
+    --foreground: 40 20% 95%;
+
+    --card: 20 10% 12%;
+    --card-foreground: 40 20% 95%;
+
+    --primary: 158 25% 45%; /* Brighter Sage for contrast */
+    --primary-foreground: 20 10% 10%;
+
+    --secondary: 20 10% 18%;
+    --secondary-foreground: 158 25% 85%;
+
+    --muted: 20 10% 16%;
+    --muted-foreground: 20 5% 65%;
+
+    --accent: 20 10% 20%;
+    --accent-foreground: 40 20% 98%;
+
+    --border: 20 10% 18%;
+    --input: 20 10% 18%;
+    --ring: 158 25% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground transition-colors duration-300;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-background/70 backdrop-blur-md border border-white/20;
+  }
+}
