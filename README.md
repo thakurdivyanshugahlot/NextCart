@@ -72,6 +72,9 @@ JWT_SECRET=your_super_secret_random_key_here
 ```
 
 ---
+## To Hit Admin Route 
+- `/admin`- Make Sure User Must be admin , you have to  do it manually from db, change it from user to admin 
+---
 
 ##  Routes & Pages
 - `/` - Home (Featured Products & Benefits)
